@@ -18,6 +18,8 @@ def init_db():
     conn.commit()
     conn.close()
 
+init_db()
+
 @app.route('/')
 def index():
     conn = sqlite3.connect(DB_NAME)
@@ -64,5 +66,4 @@ def delete(assignment_id):
     return redirect(url_for('index'))
 
 if __name__ == '__main__':
-    init_db()
     app.run(debug=True)
