@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Assignment</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 500px; margin: 60px auto; }
+        input { display: block; width: 100%; padding: 8px; margin-bottom: 12px; }
+        button { background: #2c3e50; color: white; padding: 10px 16px; border: none; border-radius: 4px; }
+    </style>
+</head>
+<body>
+    <h2>Add New Assignment</h2>
+    <form method="POST">
+        <label>Subject</label>
+        <input type="text" name="subject" required>
+        <label>Title</label>
+        <input type="text" name="title" required>
+        <label>Due Date</label>
+        <input type="date" name="due_date" required>
+        <button type="submit">Save Assignment</button>
+    </form>
+    <p><a href="/">← Back to list</a></p>
+</body>
+</html>
